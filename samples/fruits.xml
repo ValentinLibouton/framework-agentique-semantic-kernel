@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE VenteDeFruits [
+<!ELEMENT VenteDeFruits (fruits, ventes)>
+<!ELEMENT fruits (variete)*>
+<!ELEMENT variete (vnom, cueillette)>
+<!ELEMENT ventes (magasin)*>
+<!ELEMENT magasin (mnom, gamme)>
+<!ELEMENT gamme (fruit)*>
+<!ELEMENT vnom (#PCDATA)>
+<!ELEMENT mnom (#PCDATA)>
+<!ELEMENT cueillette (#PCDATA)>
+<!ELEMENT fruit (#PCDATA)>
+<!ATTLIST vnom sorte CDATA #REQUIRED>
+<!ATTLIST fruit unit (euro|eurocent) #REQUIRED>
+<!ATTLIST fruit prix CDATA #REQUIRED>
+<!ATTLIST fruit stock CDATA #REQUIRED>
+]>
+<VenteDeFruits>
+<fruits>
+   <variete><vnom sorte="poire">Conference</vnom>
+            <cueillette>octobre</cueillette>              </variete>
+   <variete><vnom sorte="poire">Doyenne</vnom>
+            <cueillette>octobre</cueillette>              </variete>
+   <variete><vnom sorte="pomme">Jonathan</vnom>
+            <cueillette>octobre</cueillette>              </variete>
+   <variete><vnom sorte="pomme">Reinette de France</vnom>
+            <cueillette>octobre</cueillette>              </variete>
+   <variete><vnom sorte="prune">Mirabelle de Nancy</vnom>
+            <cueillette>aout</cueillette>                 </variete>
+   <variete><vnom sorte="pomme">James Grieve</vnom>
+            <cueillette>aout</cueillette>                 </variete>
+   <variete><vnom sorte="prune">Queen Victoria</vnom>
+           <cueillette>aout</cueillette>                  </variete>
+   <variete><vnom sorte="cerise">Bigarreau Sunburst</vnom>
+            <cueillette>juillet</cueillette>              </variete>
+</fruits>
+<ventes>
+   <magasin>
+      <mnom>Aldi</mnom>
+      <gamme><fruit unit="eurocent" prix="205" stock="11">Conference</fruit>
+             <fruit unit="eurocent" prix="145" stock="2">Jonathan</fruit>
+             <fruit unit="euro"     prix="2.40" stock="2">Reinette de France</fruit> </gamme>
+   </magasin>
+   <magasin>
+      <mnom>Lidl</mnom>
+      <gamme><fruit unit="euro" prix="1.90" stock="11">Conference</fruit>
+             <fruit unit="euro" prix="2.45" stock="9">Queen Victoria</fruit>         </gamme>
+   </magasin>
+   <magasin>
+      <mnom>Colruyt</mnom>
+      <gamme><fruit unit="euro" prix="2.10" stock="3">Conference</fruit>
+             <fruit unit="euro" prix="2.75" stock="7">Queen Victoria</fruit>
+             <fruit unit="eurocent" prix="145" stock="2">Jonathan</fruit>            </gamme>
+   </magasin>
+</ventes>
+</VenteDeFruits>

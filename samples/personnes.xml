@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<personnes>
+  <personne nom="Clark" prenom="James">
+    <email>jjc@jclark.com</email>
+    <adresse code="10110">
+      18/8 Sukhumvit Soi 21,
+      Bangkok, Thailand</adresse>
+    <phone number="+66 2 661 7834" />
+  </personne>
+  <personne nom="Gray" prenom="James">
+    <email>gray@microsoft.com</email>
+    <adresse code="94105">
+      455 Market St, Suite 1690
+      San Francisco, CA.
+    </adresse>
+    <phone number="+1 415 778 8222" />
+  </personne>
+  <personne nom="Doe" prenom="John">
+    <email>john@doe.com</email>
+    <email>john.doe@usfca.edu</email>
+    <adresse code="94105">
+      455 Market St, Suite 1248
+      San Francisco, CA.
+    </adresse>
+    <phone number="+1 234 567 890" />
+  </personne>
+  <personne nom="Doe" prenom="Peter">
+    <email>peter@doe.com</email>
+    <adresse code="1234">
+      Somewhere in the US
+    </adresse>
+    <phone number="+1 421 842 000" />
+  </personne>
+  <personne nom="Bar" prenom="James">
+    <email>james.bar@mail.com</email>
+    <adresse code="24816">
+      Somewhere else in the US
+    </adresse>
+    <phone number="+1 123 581 321"/>
+  </personne>
+  <personne nom="Hetfield" prenom="James">
+    <email>james@metallica.com</email>
+    <adresse code="94901-3581">
+      369-B Third Street, PMB #194,
+      San Rafael, CA
+    </adresse>
+    <phone number="+1 235 813 213"/>
+  </personne>
+  <personne nom="Zoidberg" prenom="John">
+    <email>zoidberg@planetexpress.net</email>
+    <adresse code="210023">
+      The dumpster,
+      Planet Express, Inc.
+      57th Street,
+      Manhattan, New New York
+    </adresse>
+    <phone number="+3 141 592 653"/>
+  </personne>
+  <personne nom="Freeman" prenom="Gordon">
+    <email>gordon.freeman@blackmesa.gov</email>
+    <adresse code="98142">
+      Undisclosed,
+      Seattle, Washington, USA
+    </adresse>
+    <phone number="+6 626 070 040"/>
+  </personne>
+</personnes>

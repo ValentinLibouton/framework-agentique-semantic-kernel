@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!DOCTYPE composition SYSTEM "parts.dtd">
+<composition>
+<part name="voiture" manufacturer="renault">
+  <part name="moteur" manufacturer="renault">
+    <part name="bloc-moteur" manufacturer="renault"/>
+    <part name="boite-de-vitesses" manufacturer="shimano"/>
+    <part name="systeme-de-refroidissement" manufacturer="bosch"/>
+  </part>
+  <part name="roues" manufacturer="renault">
+    <part name="jante" manufacturer="renault"/>
+    <part name="pneu" manufacturer="michelin">
+      <part name="soupape" manufacturer="bosch"/>
+    </part>
+  </part>
+</part>
+<part name="ordinateur" manufacturer="dell">
+  <part name="processeur" manufacturer="intel"/>
+  <part name="ecran" manufacturer="iiyama"/>
+</part>
+</composition>

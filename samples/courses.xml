@@ -1,0 +1,56 @@
+<?xml version="1.0"?>
+<!DOCTYPE CYCLISME SYSTEM "courses.dtd">
+<?xml-stylesheet type="text/xsl" href="xslt_exam_ch_2013.xsl"?>
+<CYCLISME>
+<COUREURS>
+   <COUREUR id="tb" naissance="1980" nat="B">Tom Boonen</COUREUR>
+   <COUREUR id="pg" naissance="1982" nat="B">Philippe Gilbert</COUREUR>
+   <COUREUR id="nn" naissance="1980" nat="B">Nick Nuyens</COUREUR>
+   <COUREUR id="sc" naissance="1979" nat="F">Sylvain Chavanel</COUREUR>
+   <COUREUR id="fc" naissance="1981" nat="CH">Fabian Cancellara</COUREUR>
+   <COUREUR id="fp" naissance="1981" nat="I">Filippo Pozzato</COUREUR>
+   <COUREUR id="ab" naissance="1979" nat="I">Alessandro Ballan</COUREUR>
+   <COUREUR id="jv" naissance="1981" nat="B">Johan Vansummeren</COUREUR>
+   <COUREUR id="mt" naissance="1977" nat="NL">Maarten Tjallingii</COUREUR>
+   <COUREUR id="st" naissance="1984" nat="F">Sebastien Turgot</COUREUR>
+   <COUREUR id="vn" naissance="1984" nat="I">Vincenzo Nibali</COUREUR>
+   <COUREUR id="sg" naissance="1980" nat="AUS">Simon Gerrans</COUREUR>
+   <COUREUR id="ib" naissance="1977" nat="I">Ivan Basso</COUREUR>
+</COUREURS>
+<COURSES>
+<COURSE nom="TourDesFlandres">
+   <PODIUM annee="2011">
+      <COUREUR id="nn"/>
+      <COUREUR id="sc"/>
+      <COUREUR id="fc"/>
+   </PODIUM>
+   <PODIUM annee="2012">
+      <COUREUR id="tb"/>
+      <COUREUR id="fp"/>
+      <COUREUR id="ab"/>
+   </PODIUM>
+</COURSE>
+<COURSE nom="ParisRoubaix">
+   <PODIUM annee="2011">
+      <COUREUR id="jv"/>
+      <COUREUR id="fc"/>
+      <COUREUR id="mt"/>
+   </PODIUM>
+   <PODIUM annee="2012">
+      <COUREUR id="tb"/>
+      <COUREUR id="st"/>
+      <COUREUR id="ab"/>
+   </PODIUM>
+</COURSE>
+<COURSE nom="MilanSanRemo">
+   <PODIUM annee="2012">
+      <COUREUR id="sg"/>
+      <COUREUR id="fc"/>
+      <COUREUR id="vn"/>
+   </PODIUM>
+</COURSE>
+</COURSES>
+</CYCLISME>
+
+
+

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE catalog [
+<!ELEMENT catalog (book*)>
+<!ELEMENT book (author, title, genre, sales)>
+<!ELEMENT author (last, first)>
+<!ELEMENT last (#PCDATA)>
+<!ELEMENT first (#PCDATA)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT genre (#PCDATA)>
+<!ELEMENT sales (sale*)>
+<!ELEMENT sale (#PCDATA)>
+<!ATTLIST book id CDATA #REQUIRED>
+<!ATTLIST sale bookstore CDATA #REQUIRED>
+<!ATTLIST sale unit (EUR|USD) #REQUIRED>
+]>
+<catalog>
+  <book id="bk101">
+    <author><last>Gambardella</last><first>Matthew</first></author>
+    <title>XML Developer’s Guide</title><genre>Computer</genre>
+    <sales><sale bookstore="Amazon.com" unit="USD">44.95</sale>
+           <sale bookstore="Proxis.com" unit="EUR">34.00</sale>
+           <sale bookstore="AbeBooks" unit="EUR">33.50</sale>
+    </sales>
+  </book>
+  <book id="bk103">
+    <author><last>Corets</last><first>Eva</first></author>
+    <title>Maeve Ascendant</title><genre>Science Fiction</genre>
+    <sales><sale bookstore="Biblio.com" unit="USD">11.95</sale>
+           <sale bookstore="Proxis.com" unit="EUR">12.00</sale>
+    </sales>
+  </book>
+  <book id="bk104">
+    <author><last>Corets</last><first>Eva</first></author>
+    <title>Oberon’s Legacy</title><genre>Fantasy</genre>
+    <sales><sale bookstore="Alibris" unit="EUR">11.95</sale>
+           <sale bookstore="Proxis.com" unit="EUR">9.00</sale>
+    </sales>
+  </book>
+  <book id="bk105">
+    <author><last>Corets</last><first>Eva</first></author>
+    <title>The Sundered Grail</title><genre>Fantasy</genre>
+    <sales><sale bookstore="Amazon.com" unit="USD">5.95</sale>
+           <sale bookstore="Books-A-Million" unit="USD">5.95</sale>
+    </sales>
+  </book>
+  <book id="bk109">
+    <author><last>Kress</last><first>Peter</first></author>
+    <title>Paradox Lost</title><genre>Science Fiction</genre>
+    <sales><sale bookstore="Amazon.com" unit="USD">14.95</sale>
+           <sale bookstore="Proxis.com" unit="EUR">9.95</sale>
+    </sales>
+  </book>
+  <book id="bk110">
+    <author><last>O’Brien</last><first>Tim</first></author>
+    <title>Microsoft .NET: The Programming Bible</title><genre>Computer</genre>
+    <sales><sale bookstore="Biblio.com" unit="USD">36.95</sale>
+           <sale bookstore="Proxis.com" unit="EUR">27.00</sale>
+    </sales>
+  </book>
+  <book id="bk111">
+    <author><last>O’Brien</last><first>Tim</first></author>
+    <title>MSXML3: A Comprehensive Guide</title><genre>Computer</genre>
+    <sales><sale bookstore="Amazon.com" unit="USD">36.95</sale>
+           <sale bookstore="Alibris" unit="EUR">27.00</sale>
+    </sales>
+  </book>
+</catalog>

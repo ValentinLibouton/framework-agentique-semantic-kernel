@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<!DOCTYPE DIAMONDLEAGUE [
+<!ELEMENT DIAMONDLEAGUE (ATHLETES , MEETINGS)>
+<!ELEMENT ATHLETES (ATHLETE)*>
+<!ELEMENT MEETINGS (YEAR)*>
+<!ELEMENT YEAR (MEETING)*>
+<!ELEMENT MEETING (DISCIPLINE)*>
+<!ELEMENT DISCIPLINE (ATHLETE)*>
+<!ELEMENT ATHLETE (#PCDATA)>
+<!ATTLIST ATHLETE id CDATA #REQUIRED>
+<!ATTLIST ATHLETE sex CDATA #IMPLIED>
+<!ATTLIST ATHLETE nat CDATA #IMPLIED>
+<!ATTLIST ATHLETE result CDATA #IMPLIED>
+<!ATTLIST ATHLETE rank CDATA #IMPLIED>
+<!ATTLIST DISCIPLINE name CDATA #REQUIRED>
+<!ATTLIST DISCIPLINE sex CDATA #REQUIRED>
+<!ATTLIST YEAR yr CDATA #REQUIRED>
+<!ATTLIST MEETING city CDATA #REQUIRED>
+<!ATTLIST MEETING date CDATA #REQUIRED>
+]>
+<DIAMONDLEAGUE>
+  <ATHLETES>
+    <ATHLETE id="ms" sex="F" nat="FRA">Myriam Soumare</ATHLETE>
+    <ATHLETE id="yb" sex="M" nat="JAM">Yohann Blake</ATHLETE>
+    <ATHLETE id="ub" sex="M" nat="JAM">Usain Bolt</ATHLETE>
+    <ATHLETE id="nc" sex="M" nat="JAM">Nesta Carter</ATHLETE>
+    <ATHLETE id="kb" sex="M" nat="BEL">Kevin Borlee</ATHLETE>
+    <ATHLETE id="jb" sex="M" nat="BEL">Jonathan Borlee</ATHLETE>
+    <ATHLETE id="cm" sex="M" nat="NED">Churandy Martina</ATHLETE>
+    <ATHLETE id="kj" sex="M" nat="GRD">Kirani James</ATHLETE>
+    <ATHLETE id="cl" sex="M" nat="FRA">Christophe Lemaitre</ATHLETE>
+  </ATHLETES>
+  <MEETINGS>
+    <YEAR yr="2012">
+      <MEETING city="Bruxelles" date="Sep 7">
+        <DISCIPLINE name="200m" sex="F">
+          <ATHLETE id="ms" result="22.63" rank="1"/>
+          <ATHLETE id="ub" result="19.58" rank="43"/>
+        </DISCIPLINE>
+        <DISCIPLINE name="200m" sex="M">
+          <ATHLETE id="yb" result="19.54" rank="1"/>
+          <ATHLETE id="cl" result="20.17" rank="3"/>
+          <ATHLETE id="ms" result="22.63" rank="42"/>
+        </DISCIPLINE>
+        <DISCIPLINE name="100m" sex="M">
+          <ATHLETE id="ub" result="9.86" rank="1"/>
+          <ATHLETE id="nc" result="9.96" rank="2"/>
+        </DISCIPLINE>
+        <DISCIPLINE name="400m" sex="M">
+          <ATHLETE id="kb" result="44.75" rank="1"/>
+          <ATHLETE id="jb" result="45.02" rank="2"/>
+        </DISCIPLINE>
+      </MEETING>
+      <MEETING city="Lausanne" date="Aug 23">
+        <DISCIPLINE name="200m" sex="M">
+          <ATHLETE id="ub" result="19.58" rank="1"/>
+          <ATHLETE id="cm" result="19.85" rank="2"/>
+        </DISCIPLINE>
+        <DISCIPLINE name="400m" sex="M">
+          <ATHLETE id="kj" result="44.37" rank="1"/>
+          <ATHLETE id="kb" result="45.27" rank="3"/>
+        </DISCIPLINE>
+      </MEETING>
+    </YEAR>
+    <YEAR yr="2011">
+      <MEETING city="Bruxelles" date="Sep 16">
+        <DISCIPLINE name="400m" sex="M">
+          <ATHLETE id="jb" result="44.78" rank="1"/>
+          <ATHLETE id="kb" result="44.97" rank="2"/>
+        </DISCIPLINE>
+      </MEETING>
+    </YEAR>
+  </MEETINGS>
+</DIAMONDLEAGUE>
